@@ -1,0 +1,10 @@
+workflows:
+  simulator-probe:
+    name: iOS Simulator Readiness Probe
+    instance_type: mac_mini_m2
+    max_build_duration: 6
+    environment:
+      xcode: '26.6'
+    scripts:
+      - name: Run the standalone simulator probe
+        script: python3 -B probe.py
